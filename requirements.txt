@@ -1,0 +1,8 @@
+streamlit>=1.37
+torch>=2.9
+resemblyzer>=0.1.1
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+audio-recorder-streamlit>=0.0.8
+SpeechRecognition>=3.10.0
